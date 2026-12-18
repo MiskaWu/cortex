@@ -1,0 +1,17 @@
+# 只提交程式、規格和人工建立的 fixture
+/.local/
+/knowledge/
+/research/
+/raw/
+/vault/
+/inbox/
+.obsidian/
+.env
+.env.*
+*.pem
+*.key
+*.bundle
+*.zip
+/knowledge-bridge
+/knowledge-bridge.exe
+.DS_Store
