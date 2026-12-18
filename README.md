@@ -1,4 +1,6 @@
-# knowledge-bridge
+# Cortex
+
+Cortex 負責跨 Agent 知識管理。第一階段沿用獨立的 knowledge 研究庫，未來的個人記憶模組將分開儲存與授權。
 
 讓 ChatGPT 與 Claude 先找以前查過的結論，針對過期或條件不同的部分重查，最後留下可以核對的研究紀錄。
 

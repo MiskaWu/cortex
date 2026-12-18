@@ -1,3 +1,3 @@
-module github.com/MiskaWu/knowledge-bridge
+module github.com/MiskaWu/cortex
 
 go 1.25.0

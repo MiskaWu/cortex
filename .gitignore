@@ -12,6 +12,6 @@
 *.key
 *.bundle
 *.zip
-/knowledge-bridge
-/knowledge-bridge.exe
+/cortex
+/cortex.exe
 .DS_Store

@@ -1,4 +1,4 @@
-// Command knowledge-bridge searches existing research notes or stages a draft.
+// Command cortex searches existing research notes or stages a draft.
 // Neither operation modifies the research library.
 package main
 
@@ -170,7 +170,7 @@ func run(args []string, input io.Reader, output io.Writer) error {
 		}
 		return enc.Encode(map[string]string{"state": "staged", "file": name})
 	default:
-		return errors.New("usage: knowledge-bridge search <research-dir> <query> | knowledge-bridge stage < draft.md")
+		return errors.New("usage: cortex search <research-dir> <query> | cortex stage < draft.md")
 	}
 }
 func main() {
