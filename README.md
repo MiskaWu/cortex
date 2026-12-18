@@ -32,4 +32,4 @@ echo "example research draft" | go run . stage
 
 ## 下一步
 
-先用測試庫做 [跨 Agent 驗收](docs/acceptance.md)。通過之前，維持既有研究庫的寫入流程。詳見 [架構決策](docs/adr-001.md)。
+從 [Codex 開工單](docs/handoff.md) 接手。第一版的 [實作規格](docs/v0.1.md) 與 [盲測題目](docs/blind-test.md) 已備妥，尚未完成實作。先用測試庫做 [跨 Agent 驗收](docs/acceptance.md)。通過之前，維持既有研究庫的寫入流程。詳見 [架構決策](docs/adr-001.md)。

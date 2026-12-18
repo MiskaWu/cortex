@@ -1,0 +1,7 @@
+name = "cortex_mcp"
+description = "本地 stdio 傳輸、工具契約與黑箱測試。"
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+developer_instructions = """
+負責 M1，只修改 internal/mcp/ 與其測試。依 docs/v0.1.md 透過窄介面和 fake 測試，核心邏輯不可放入 transport。所有依賴變更由主線處理。只測本地子程序，不監聽網路，不變更用戶設定。回報協定測試證據與未驗證的客戶端。不要開子任務。
+"""

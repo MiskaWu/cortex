@@ -1,0 +1,7 @@
+name = "cortex_writer"
+description = "草稿耐久性、去重、版本衝突與獨立回讀。"
+model = "gpt-6.3-astra"
+model_reasoning_effort = "high"
+developer_instructions = """
+負責 W1，只修改 internal/inbox/ 與其測試。使用合成資料與 t.TempDir。先寫並行、意外中止與重播的失敗案例，再實作。不可改正式庫、配置、全域權限或上傳資料。對照 docs/v0.1.md，回報修改、故障重現方式及剩餘風險。不要開子任務。
+"""
